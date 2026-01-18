@@ -1,0 +1,19 @@
+{
+  "tomato": {
+    "water": "daily",
+    "sun": "full",
+    "spacing": "24 inches"
+  },
+  "basil": {
+    "water": "every 2 days",
+    "sun": "partial",
+    "spacing": "12 inches"
+  },
+  "pepper": {
+    "water": "every 2 days",
+    "sun": "full",
+    "spacing": "18 inches"
+  }
+}
+
+
